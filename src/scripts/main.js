@@ -17,5 +17,5 @@ for (const input of inputElements) {
   label.htmlFor = input.id;
   label.textContent = makeAllLettersBig(input.name);
 
-  input.parentElement.append(label);
+  input.parentElement.prepend(label);
 }
