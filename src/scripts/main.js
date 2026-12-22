@@ -1,4 +1,5 @@
 'use strict';
+
 const form = [...document.querySelectorAll('form')];
 
 const input = form.flatMap((el) => {
