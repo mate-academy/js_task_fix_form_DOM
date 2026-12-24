@@ -1,6 +1,6 @@
 'use strict';
 
-const inputs = document.querySelectorAll('input');
+const inputs = document.querySelectorAll('form input');
 const parentContainer = document.querySelectorAll('.field');
 
 for (let i = 0; i < inputs.length; i++) {
